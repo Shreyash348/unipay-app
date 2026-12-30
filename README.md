@@ -28,6 +28,38 @@ Kotlin, Jetpack Compose, Android Studio, Coil, MVVM-style ViewModels, Node.js, E
 
 - Built for a college hackathon.
 
+## Project Details
+
+| Field | Details |
+|---|---|
+| Project type | College Hackathon Project |
+| Platform | Android |
+| Language | Kotlin (45 files) |
+| Package | `com.example.unipay` |
+| Min SDK / Target SDK / Compile SDK | 26 / 35 / 35 |
+| Permissions | CAMERA (QR), INTERNET, POST_NOTIFICATIONS, USE_BIOMETRIC, VIBRATE |
+
+## Key Screens / Activities
+
+- Login / OTP / Register / Complete Profile
+- Home dashboard, Wallet, Linked Cards
+- QR Scanner, Send / Receive, Crypto Payment
+- Currency Converter, Wallet Exchange
+- Analytics, History, Notifications
+- Profile, Privacy, Wallet Settings
+
+## Highlights
+
+- Kotlin + Jetpack Compose MVVM-style app (ViewModels, repositories, service locator)
+- Node.js/Express + Ethers.js backend in backend/ (Polygon Amoy testnet mock-token flow) - demo/testnet only, not real-money processing
+
+## Screenshots & Activity Pages
+
+![Activity page 1](docs/screenshots/screen-1.png)
+
+Activity-page screenshot(s) from running the app on an emulator.
+
+
 ## Author
 **Shreyash Patil** - Android Developer (Java / Kotlin), B.E. Information Technology student.
 GitHub: [@Shreyash348](https://github.com/Shreyash348) - Email: patilshreyash0701@gmail.com
