@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.UniPay" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- We use Compose for everything, so we only need a basic NoActionBar theme here -->
+    </style>
+
+    <style name="Theme.UniPay" parent="Base.Theme.UniPay" />
+</resources>
